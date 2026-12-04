@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "market.inko/compatibility",
+  "title": "INKO Compatibility",
+  "description": "Find compatible INKO inks and consumables by printer model, with links to products.",
+  "websiteUrl": "https://inko.market",
+  "version": "1.0.0",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://mcp.inko.market/mcp" }
+  ]
+}
